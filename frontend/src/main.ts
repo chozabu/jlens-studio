@@ -1680,7 +1680,7 @@ function renderModelsTab(body: HTMLElement): void {
              <button class="btn ${state.useLiveModel ? 'btn-primary' : ''}" id="toggle-live-btn">
                ${state.useLiveModel ? '● Using Live GPU Model (Click for Demo)' : 'Switch to Live GPU Model'}
              </button>`
-          : `<div class="note-box">Currently running in <strong>Interactive Demo Mode</strong>. Load <strong>Qwen 2.5 1.5B (J++ Lens)</strong> below to trace real activations on your RTX 4090!</div>`
+          : `<div class="note-box">Currently running in <strong>Interactive Demo Mode</strong>. Load <strong>Qwen 2.5 1.5B (J++ Lens)</strong> below to trace real activations on your local GPU!</div>`
       }
       ${state.loadingModelMsg ? `<div class="note-box">${escapeHtml(state.loadingModelMsg)}</div>` : ''}
     </div>
@@ -1705,7 +1705,7 @@ function renderModelsTab(body: HTMLElement): void {
     <div class="section-card">
       <div class="section-title"><span>Local Models (Unsloth / ComfyUI / HF Cache)</span></div>
       <div style="display:flex;gap:6px">
-        <input id="scan-dir-input" class="prompt-input" placeholder="Extra folder path (e.g. D:\\ComfyUI\\models\\LLM)" value="${escapeHtml(state.customScanDir)}" />
+        <input id="scan-dir-input" class="prompt-input" placeholder="Extra folder path (e.g. /path/to/models)" value="${escapeHtml(state.customScanDir)}" />
         <button class="btn btn-sm" id="scan-btn">Scan</button>
       </div>
       ${

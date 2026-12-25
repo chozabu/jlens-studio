@@ -445,7 +445,7 @@ def post_self_reflect(req: SelfReflectRequest):
         prompt=req.prompt,
         initial_answer=ans,
         brain_scan=scan,
-        blind_reflection="(Demo mode) Load Qwen 2.5 1.5B in Models to run real Blind vs. J-Space Mirror self-reflection on your RTX 4090!",
+        blind_reflection="(Demo mode) Load Qwen 2.5 1.5B in Models to run real Blind vs. J-Space Mirror self-reflection on your local GPU!",
         mirror_reflection="(Demo mode) With a live GPU model loaded, the model reads its own J-space brain scan above to diagnose shortcuts and self-correct.",
     )
 

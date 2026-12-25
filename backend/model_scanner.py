@@ -17,7 +17,7 @@ RECOMMENDED_MODELS: list[dict[str, Any]] = [
     },
     {
         "model_id": "Qwen/Qwen3-4B",
-        "label": "Qwen 3 4B — J++ Lens (Smartest 16GB fit! ~8.5 GB VRAM)",
+        "label": "Qwen 3 4B — J++ Lens (Strongest reasoning, ~8.5 GB VRAM)",
         "vram_gb": 8.5,
         "lens_repo": "neuronpedia/jacobian-lens",
         "lens_filename": "qwen3-4b/jpp/Salesforce-wikitext/Qwen3-4B_jpp_lens.pt",
